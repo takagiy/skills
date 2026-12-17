@@ -4,4 +4,9 @@ description: Skills and agents for writing for readers, writing instructions, th
 author: takagiy
 license: MIT
 repository: https://github.com/takagiy/skills
+dependencies:
+  apm:
+    - blader/humanizer/skills/humanizer
+    - hardikpandya/stop-slop
+    - petergyang/no-ai-slop/skills/no-ai-slop
 includes: auto
