@@ -7,7 +7,13 @@ repository: https://github.com/takagiy/skills
 dependencies:
   apm:
     - blader/humanizer/skills/humanizer
-    - DietrichGebert/ponytail/skills
+    - DietrichGebert/ponytail/skills/ponytail
+    - DietrichGebert/ponytail/skills/ponytail-audit
+    - DietrichGebert/ponytail/skills/ponytail-debt
+    - DietrichGebert/ponytail/skills/ponytail-gain
+    - DietrichGebert/ponytail/skills/ponytail-help
+    - DietrichGebert/ponytail/skills/ponytail-review
+    - DietrichGebert/ponytail/skills/ponytail-task-to-pr
     - hardikpandya/stop-slop
     - petergyang/no-ai-slop/skills/no-ai-slop
 includes: auto
